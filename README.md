@@ -1,4 +1,4 @@
-<a href="https://chenzhiyong1994.github.io/chenzhiyong1994/video/01.mp4" title="播放《宣纸留白》"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/chenzhiyong1994/chenzhiyong1994/main/assets/studio.svg#still"><img width="100%" src="./assets/studio.svg" alt="播放《宣纸留白》。窗边工作室从晚霞转入星夜。卡北莫多敲代码、看书、弹琴。窗台上挤着三只戴红绳金铃的猫，从左到右是奶油白、狸花白和橘猫。"></picture></a>
+<a href="https://chenzhiyong1994.github.io/chenzhiyong1994/?play=1" title="打开七首连播，从《宣纸留白》开始"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/chenzhiyong1994/chenzhiyong1994/main/assets/studio.svg#still"><img width="100%" src="./assets/studio.svg" alt="打开七首连播，从《宣纸留白》开始。窗边工作室从晚霞转入星夜。卡北莫多敲代码、看书、弹琴。窗台上挤着三只戴红绳金铃的猫，从左到右是奶油白、狸花白和橘猫。"></picture></a>
 
 <h2><img src="./assets/sprout.svg" alt="" width="28" align="absmiddle"> 嗨，我是卡北莫多。</h2>
 
